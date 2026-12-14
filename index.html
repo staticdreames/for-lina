@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>For Lina ♡</title>
+  <style>
+    :root {
+      --bg: #101827;
+      --panel: rgba(255,255,255,.065);
+      --text: #f5f1ed;
+      --muted: #c5c2c5;
+      --accent: #e9b8c7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(132,115,166,.22), transparent 38%),
+        radial-gradient(ellipse at 85% 65%, rgba(197,137,158,.13), transparent 40%),
+        var(--bg);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+    .wrap { width: min(880px, 90%); margin: auto; }
+    header {
+      min-height: 90vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 80px 0;
+    }
+    .eyebrow {
+      color: var(--accent);
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      font: 12px/1.5 Arial, sans-serif;
+    }
+    h1 { font-size: clamp(3.5rem, 12vw, 7rem); line-height: 1; margin: 22px 0; font-weight: 400; }
+    .heart { color: var(--accent); font-size: 1.6rem; }
+    .intro { max-width: 590px; margin: 0 auto; color: var(--muted); font-size: 1.12rem; }
+    .scroll { display: inline-block; margin-top: 48px; color: var(--accent); text-decoration: none; font: 12px Arial, sans-serif; letter-spacing: .16em; }
+    section { padding: 54px 0; }
+    .card {
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,.11);
+      border-radius: 22px;
+      padding: clamp(24px, 5vw, 48px);
+      box-shadow: 0 18px 60px rgba(0,0,0,.12);
+    }
+    h2 { color: var(--accent); font-weight: 400; font-size: 2rem; margin: 0 0 18px; }
+    p { margin: 0 0 17px; }
+    .quote { font-size: clamp(1.35rem, 4vw, 2rem); line-height: 1.5; text-align: center; }
+    .small { color: var(--muted); font: 13px/1.7 Arial, sans-serif; }
+    footer { text-align: center; padding: 55px 0 70px; color: var(--muted); }
+    .star { color: var(--accent); padding: 0 7px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .card { animation: rise .8s ease both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div>
+      <div class="eyebrow">A little place to remember</div>
+      <h1>For Lina</h1>
+      <div class="heart">♡</div>
+      <p class="intro">Some people become part of your heart, even when life doesn't give you enough time with them.</p>
+      <a class="scroll" href="#letter">READ MY WORDS ↓</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="letter">
+      <div class="card">
+        <h2>Dear Lina,</h2>
+        <p>I was only around 10 or 11 when you became someone so important to me. I was young, but what I felt was real, and I still carry those memories with me.</p>
+        <p>I miss you. I wish you could have stayed longer and that we could have had more time. There are things I never got to say, and moments I wish we could have shared.</p>
+        <p>Life will keep moving, and I may meet and care about many people. But nobody will be exactly you. You will always have your own place in my heart.</p>
+        <p>Thank you for being part of my story, Lina. I hope this little page keeps a piece of your memory alive.</p>
+        <p>With love, always. <span class="heart">♡</span></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="card">
+        <p class="quote">“I will meet many people in this life, but there will never be another Lina.”</p>
+        <p class="small" style="text-align:center; margin:18px 0 0;">A memory held with love.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="card">
+        <h2>For the memories</h2>
+        <p>This page is here for the moments I remember, the things I wish I could tell you, and the love that remains.</p>
+        <p class="small">You can add a favourite memory or a photo here later, if you want. You don't have to share anything you're not comfortable making public.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="heart">♡</div>
+    <p>Forever remembered, Lina.</p>
+    <span class="small">Made with love.</span>
+  </footer>
+</body>
+</html>
